@@ -1,0 +1,283 @@
+:root{
+    --main-color: #049447;
+    --black: #13131a;
+    --bg: #010103;
+    --red: #f82222;
+    --verde: #509360;
+    --border: 0.1rem solid rgba(255,255,255,0.3);
+    font-size: 10px;
+    font-family: "Roboto", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+}
+
+body{
+    background-color: var(--bg);
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.header{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--border);
+    background-color: #010103;
+} 
+
+.header section{ 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+
+    
+
+}
+
+.header .logo img{
+    width: 10rem;
+    height: auto;
+    margin-right: 30rem;
+} 
+
+.navbar a{
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color: #fff;
+
+}
+
+.navbar a:hover{
+    color: var(--main-color);
+    border-bottom: 0.1rem solid var(--verde);
+    padding-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+.btn{
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 1rem 3rem;
+    display: inline-block;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.btn2{
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 1rem 3rem;
+    display: inline-block;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.btn2:hover{
+    letter-spacing: 0.1rem;
+}
+
+
+.btn:hover{
+    letter-spacing: 0.1rem;
+}
+
+.home-container{
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%),
+  url("../imagens/Adding One Treasure Hunt Worksheet Green and Blue Educational Style.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+    height: 150vh;
+    background-position: center;
+    background-size: cover; 
+}
+
+.home-container section{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.content{
+    max-width: 60rem;
+}
+
+.content h3{
+    padding-top: 1rem;
+    color: #fff;
+    font-size: 4rem;
+}
+
+.content h2{
+    padding-top: 30rem;
+    color: #fff;
+    font-size: 4rem;
+}
+
+.content p {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 100;
+    line-height: 1.5;
+    padding: 1rem 0;
+    text-align: justify;
+}
+
+.navbar{
+    display: flex;
+    /* align-items: center; */
+    /* column-gap: 30px; */
+    list-style: none;
+    /* margin-right: 100rem; */
+} 
+
+.title{
+    font-size: 5rem;
+    color: var(--main-color);
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
+} 
+
+.title span{
+    color: #fff;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+.about .row {
+    /* deixa um ao lado do outro o display flex */
+     display: flex; 
+     align-items: center;
+     background-color: var(--black);
+     gap: 1.0rem;
+     border-radius: 2rem;
+}
+
+.about .row .content{
+    padding: 2rem;
+
+}
+
+.about .row .content h3{
+    font-size: 3rem;
+    color: #fff;
+}
+
+.about .row .content p{
+    font-size: 1.6rem;
+    color: #fff;
+    /* padding: 1rem 0; */
+    line-height: 1.5;
+    padding-bottom: 10px;
+    margin-top: 5rem;
+}
+
+.container-image img{
+    /* height: 60vh;
+    width: 70vh; */
+    padding-left: 1rem ;
+    align-items: center;
+}
+
+.box-container p{
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 100;
+    line-height: 1.5;
+    padding: 1rem 0;
+    text-align:left;
+} 
+.box-container h3{
+    padding-top: 2rem;
+    color: #fff;
+    font-size: 4rem;
+}
+
+.curiosidade .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 12rem;
+}
+
+.curiosidade .box-container .box{
+    text-align: center;
+    border: var(--border);
+    padding: 5rem;
+}
+
+.curiosidade .box-container .box img{
+    height: 10rem;
+}
+
+.curiosidade .box-container .box img:hover{
+    transform: scale(1.8);
+}
+
+.curiosidade .box-container .box h3{
+    color: #fff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+
+.review .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 12rem;
+}
+
+.review .box-container .box{
+    text-align: center;
+    border: var(--border);
+    padding: 3rem 2rem;
+}
+
+.review .box-container .box .user{
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+}
+.review .box-container .box p{
+   font-size: 1.3rem;
+   color: #fff;
+   padding: 2rem 0;
+   line-height: 1.5;
+   font-weight: lighter;
+}
+
+.review .box-container .box h3{
+    color: #fff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+.review .title{
+    font-size: 5rem;
+    text-align: center;
+    padding: 1rem 0;
+    background: linear-gradient(to right, #afc6b7, #15731b);
+    background-clip: text;
+    color: transparent;
+}
